@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プロジェクトシート テンプレート プレビュー</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', 'Yu Gothic', sans-serif;
+    }
+    h1 {
+      color: #ffffff;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+    .preview-container {
+      width: 100%;
+      max-width: 1600px;
+      aspect-ratio: 16/9;
+      background: #000;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+    .preview-container svg {
+      width: 100%;
+      height: 100%;
+    }
+    .info {
+      color: #888;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .info p {
+      margin: 5px 0;
+    }
+    .download-btn {
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #4a90d9;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      text-decoration: none;
+    }
+    .download-btn:hover {
+      background: #3a7fc8;
+    }
+  </style>
+</head>
+<body>
+  <h1>プロジェクトシート テンプレート</h1>
+
+  <div class="preview-container">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+      <defs>
+        <style>
+          .bg { fill: #000000; }
+          .white-fill { fill: #ffffff; }
+          .dark-box { fill: #2a2a2a; stroke: #666666; stroke-width: 2; }
+          .section-header { fill: #000000; stroke: #666666; stroke-width: 2; }
+          .text-white { fill: #ffffff; font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', 'Yu Gothic', sans-serif; }
+          .text-black { fill: #000000; font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', 'Yu Gothic', sans-serif; }
+          .text-large { font-size: 56px; font-weight: bold; }
+          .text-medium { font-size: 24px; }
+          .text-small { font-size: 18px; }
+          .text-xsmall { font-size: 14px; }
+          .border-white { stroke: #ffffff; stroke-width: 4; fill: none; }
+        </style>
+      </defs>
+
+      <!-- 背景 -->
+      <rect class="bg" width="1920" height="1080"/>
+
+      <!-- 外枠 -->
+      <rect x="30" y="30" width="1860" height="1020" class="border-white"/>
+
+      <!-- ヘッダー部分 -->
+      <!-- CL/商材ボックス -->
+      <rect x="30" y="30" width="280" height="90" class="white-fill"/>
+      <text x="55" y="65" class="text-black text-medium" font-weight="bold">CL：</text>
+      <text x="55" y="100" class="text-black text-medium" font-weight="bold">商材：</text>
+
+      <!-- プロジェクト名 -->
+      <text x="500" y="95" class="text-white text-large">プロジェクト名</text>
+
+      <!-- 主担当者情報 -->
+      <text x="1860" y="60" class="text-white text-medium" text-anchor="end">主担当者氏名</text>
+      <text x="1860" y="95" class="text-white text-small" text-anchor="end">所属部門／事業部・グループ</text>
+
+      <!-- 左サイドバー：BACKGROUND -->
+      <rect x="30" y="120" width="180" height="200" class="section-header"/>
+      <text x="120" y="175" class="text-white text-medium" text-anchor="middle" font-weight="bold">BACK</text>
+      <text x="120" y="205" class="text-white text-medium" text-anchor="middle" font-weight="bold">GROUND</text>
+      <text x="120" y="250" class="text-white text-medium" text-anchor="middle">【背景】</text>
+
+      <!-- BACKGROUND コンテンツ -->
+      <rect x="210" y="120" width="700" height="200" class="dark-box"/>
+      <text x="240" y="170" class="text-white text-medium">テキストテキストテキスト</text>
+
+      <!-- 左サイドバー：CHALLENGE/SOLUTION -->
+      <rect x="30" y="320" width="180" height="400" class="section-header"/>
+      <text x="120" y="385" class="text-white text-medium" text-anchor="middle" font-weight="bold">CHALLENGE</text>
+      <text x="120" y="415" class="text-white text-medium" text-anchor="middle" font-weight="bold">／SOLUTION</text>
+      <text x="120" y="455" class="text-white text-medium" text-anchor="middle">【施策】</text>
+      <line x1="50" y1="480" x2="190" y2="480" stroke="#666666" stroke-width="1"/>
+      <text x="120" y="510" class="text-white text-xsmall" text-anchor="middle">【記載ポイント】</text>
+      <text x="120" y="540" class="text-white text-xsmall" text-anchor="middle">★企画に至った</text>
+      <text x="120" y="560" class="text-white text-xsmall" text-anchor="middle">プロセスについて</text>
+      <text x="120" y="590" class="text-white text-xsmall" text-anchor="middle">★DDらしさは？</text>
+      <text x="120" y="620" class="text-white text-xsmall" text-anchor="middle">★新規性があるか？</text>
+      <text x="120" y="650" class="text-white text-xsmall" text-anchor="middle">★仕掛けの工夫</text>
+
+      <!-- CHALLENGE/SOLUTION コンテンツ -->
+      <rect x="210" y="320" width="700" height="400" class="dark-box"/>
+      <text x="240" y="370" class="text-white text-medium">テキストテキストテキスト</text>
+
+      <!-- 左サイドバー：RESULTS -->
+      <rect x="30" y="720" width="180" height="210" class="section-header"/>
+      <text x="120" y="775" class="text-white text-medium" text-anchor="middle" font-weight="bold">RESULTS</text>
+      <text x="120" y="810" class="text-white text-medium" text-anchor="middle">【結果】</text>
+      <line x1="50" y1="835" x2="190" y2="835" stroke="#666666" stroke-width="1"/>
+      <text x="120" y="860" class="text-white text-xsmall" text-anchor="middle">【記載ポイント】</text>
+      <text x="120" y="885" class="text-white text-xsmall" text-anchor="middle">★競合勝利要因</text>
+      <text x="120" y="905" class="text-white text-xsmall" text-anchor="middle">★具体的な数値</text>
+      <text x="120" y="925" class="text-white text-xsmall" text-anchor="middle">★クライアントの反応</text>
+      <text x="120" y="945" class="text-white text-xsmall" text-anchor="middle">★今後の課題</text>
+
+      <!-- RESULTS コンテンツ -->
+      <rect x="210" y="720" width="700" height="210" class="dark-box"/>
+      <text x="240" y="770" class="text-white text-medium">テキストテキストテキスト</text>
+
+      <!-- 右側：VISUAL -->
+      <!-- VISUALヘッダー -->
+      <rect x="930" y="120" width="550" height="55" class="white-fill" stroke="#000000" stroke-width="2"/>
+      <text x="1205" y="160" class="text-black text-medium" text-anchor="middle" font-weight="bold">VISUAL</text>
+
+      <!-- VISUALコンテンツエリア -->
+      <rect x="930" y="175" width="550" height="530" class="dark-box"/>
+
+      <!-- STAFF LIST -->
+      <rect x="930" y="720" width="150" height="100" class="section-header"/>
+      <text x="1005" y="755" class="text-white text-medium" text-anchor="middle" font-weight="bold">STAFF</text>
+      <text x="1005" y="785" class="text-white text-medium" text-anchor="middle" font-weight="bold">LIST</text>
+      <text x="1005" y="815" class="text-white text-xsmall" text-anchor="middle">【社内スタッフ】</text>
+
+      <!-- STAFF LISTコンテンツ -->
+      <rect x="1080" y="720" width="400" height="100" class="dark-box"/>
+      <text x="1110" y="775" class="text-white text-medium">テキストテキストテキスト</text>
+
+      <!-- VENDOR -->
+      <rect x="930" y="830" width="150" height="100" class="section-header"/>
+      <text x="1005" y="875" class="text-white text-medium" text-anchor="middle" font-weight="bold">VENDOR</text>
+      <text x="1005" y="910" class="text-white text-xsmall" text-anchor="middle">【発注先】</text>
+
+      <!-- VENDORコンテンツ -->
+      <rect x="1080" y="830" width="400" height="100" class="dark-box"/>
+      <text x="1110" y="885" class="text-white text-medium">テキストテキストテキスト</text>
+    </svg>
+  </div>
+
+  <div class="info">
+    <p>サイズ: 1920 x 1080 (16:9 / PPT横長)</p>
+    <p>SVGファイル: project-sheet-template.svg</p>
+  </div>
+
+  <a href="project-sheet-template.svg" download class="download-btn">SVGをダウンロード</a>
+</body>
+</html>
