@@ -15,5 +15,8 @@ playwright>=1.42.0       # after pip install: run `playwright install chromium`
 # ── Google Gemini AI ──────────────────────────────────────────────────────────
 google-generativeai>=0.5.0
 
+# ── Environment variable management ──────────────────────────────────────────
+python-dotenv>=1.0.0
+
 # ── Image handling ────────────────────────────────────────────────────────────
 Pillow>=10.0.0

@@ -18,12 +18,20 @@ import io
 import streamlit as st
 import streamlit.components.v1 as components
 
+import os
+from dotenv import load_dotenv
+
 from scraper import get_page_content, take_screenshot
 from ai_chat import create_chat_session, send_message
 
 # ── Gemini configuration ─────────────────────────────────────────────────────
-GEMINI_API_KEY = "AIzaSyDXdYr1TJ7ywvn3F7vBk5uIjfrOD59F8dg"
+load_dotenv()
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_MODEL = "gemini-1.5-pro"
+
+if not GEMINI_API_KEY:
+    st.error("⚠ GEMINI_API_KEY が設定されていません。.env ファイルを確認してください。")
+    st.stop()
 
 # ── Page setup ───────────────────────────────────────────────────────────────
 st.set_page_config(
