@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* react-resizable styles */
+.react-resizable {
+  position: relative;
+}
+
+.react-resizable-handle {
+  position: absolute;
+  width: 6px;
+  height: 100%;
+  top: 0;
+  left: 0;
+  cursor: ew-resize;
+  background: transparent;
+  transition: background 0.2s;
+  z-index: 10;
+}
+
+.react-resizable-handle:hover,
+.react-resizable-handle:active {
+  background: rgba(59, 130, 246, 0.4);
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Chat message prose styles */
+.chat-prose h1, .chat-prose h2, .chat-prose h3 {
+  font-weight: 600;
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+.chat-prose h1 { font-size: 1.125rem; }
+.chat-prose h2 { font-size: 1rem; }
+.chat-prose h3 { font-size: 0.9rem; }
+.chat-prose p { margin-bottom: 0.5rem; }
+.chat-prose ul, .chat-prose ol { padding-left: 1.25rem; margin-bottom: 0.5rem; }
+.chat-prose li { margin-bottom: 0.25rem; }
+.chat-prose code {
+  background: rgba(0,0,0,0.3);
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+  font-size: 0.85em;
+  font-family: 'Courier New', monospace;
+}
+.chat-prose pre {
+  background: rgba(0,0,0,0.4);
+  padding: 0.75rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-bottom: 0.5rem;
+}
+.chat-prose pre code {
+  background: none;
+  padding: 0;
+}
+.chat-prose a {
+  color: #60a5fa;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.chat-prose a:hover {
+  color: #93c5fd;
+}
+.chat-prose blockquote {
+  border-left: 3px solid #4b5563;
+  padding-left: 0.75rem;
+  color: #9ca3af;
+  margin: 0.5rem 0;
+}
+.chat-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+.chat-prose th, .chat-prose td {
+  border: 1px solid #374151;
+  padding: 0.25rem 0.5rem;
+}
+.chat-prose th {
+  background: rgba(0,0,0,0.2);
+}

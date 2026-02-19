@@ -1,0 +1,23 @@
+# Next.js build output
+.next/
+out/
+
+# Node modules
+node_modules/
+
+# SQLite database (contains runtime data)
+*.db
+*.db-shm
+*.db-wal
+
+# Environment variables (contains API keys)
+.env.local
+.env*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
